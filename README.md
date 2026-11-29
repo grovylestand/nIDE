@@ -13,6 +13,8 @@ A full-featured on-calc IDE for TI-Nspire Lua. Now including building documents 
 - Autocompletion
 - Themes
 - Support for plugins
+- Lightweight Version Control System
+- Building to TNS using Luna on-calc.
 - Libraries, a missing feature in Nspire Lua
 <img width="320" height="240" alt="nIDE3" src="https://github.com/user-attachments/assets/4fedbf3d-fb7f-4fd6-8127-b3fbf51016d0" />
 <img width="320" height="240" alt="nIDE1" src="https://github.com/user-attachments/assets/7179c2a8-3f77-4a93-bba3-add9fe55f0af" />
